@@ -1,3 +1,4 @@
+![map](map.png)
 
 make https://github.com/luanti-org/minetestmapper work with mineclonia!
 
