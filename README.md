@@ -4,10 +4,11 @@ make https://github.com/luanti-org/minetestmapper work with mineclonia!
 ```
 git clone https://github.com/luanti-org/minetestmapper
 cd minetestmapper
-\[ ... follow minetestmapper build instructions ... \]
-wget $convert_colors.js
+  ... follow minetestmapper build instructions ...
+wget https://raw.githubusercontent.com/mai-gh/luanti-mineclonia-minetestmapper-colors/refs/heads/main/convert_colors.js
 ./minetestmapper -i ~/.minetest/worlds/world_name -o /tmp/map.png --colors ./mineclonia_colors.txt && feh /tmp/map.png
-...
+  ... ... ...
+
 WORLD MAP!
 ```
 
